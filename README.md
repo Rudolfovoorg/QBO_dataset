@@ -10,3 +10,7 @@ This repository contains test instances derived from the **sparsest k-subgraph p
 - All instance files are in **JSON format**.
 - Four levels of difficulty (labelled 1–4).
 - For each difficulty level, instance sizes vary from **40 to 160 variables**.
+
+------------------------------------------------------------------------------
+## TODO
+- Compute the missing test instance in the qbo_constrained folder, difficulties 1-4, size 120. The missing instance should be of density 0.25 with k=30.
